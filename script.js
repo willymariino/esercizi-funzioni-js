@@ -17,7 +17,7 @@ function raddoppiaPari(numeri) {
 
     const numeriRaddoppiati = []
 
-    for (i = 0; i < numeri.length; i++) {
+    for (let i = 0; i < numeri.length; i++) {
         if (i % 2 === 0) {
             let moltiplicato = i * 2
             numeriRaddoppiati.push(moltiplicato)
@@ -47,7 +47,7 @@ console.log(raddoppiaPari([]));                 // Atteso: []
 function censuraTesto(frase, parolaVietata) {
 
     const arrayDiFrasi = frase.split(" ") // Scrivi qui la tua soluzione
-    for (i = 0; i < arrayDiFrasi.length; i++) {
+    for (let i = 0; i < arrayDiFrasi.length; i++) {
         if (arrayDiFrasi[i] === parolaVietata) {
             arrayDiFrasi[i] = `"***"`
         }
@@ -73,6 +73,18 @@ console.log(censuraTesto("Bug ovunque, odio i BUG", "bug"));
 // ============================================================================
 
 function parolaPiuLunga(frase) {
+
+    let piuLunga = ""
+
+    const arrayDiFrasi = frase.split(" ")
+    for (let i = 0; i < arrayDiFrasi.length; i++) {
+        if (arrayDiFrasi[i].length > piuLunga.length) {
+            piuLunga = parole[i]
+        }
+
+    }
+
+    return piuLunga
 
 }
 
